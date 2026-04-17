@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Parental Alarm",
+  "description": "Plays loud alarm when gaming or YouTube sites are visited",
+  "version": "1.0",
+  "permissions": ["tabs", "offscreen"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "128": "icons/icon128.png"
+  }
+}
